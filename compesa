@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+
+<title>Compesa - Consulta de Abastecimento</title>
+
+<meta name="theme-color" content="#0077cc">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+
+    background:linear-gradient(180deg,#0d6efd,#4fa8ff);
+
+    font-family:Arial,Helvetica,sans-serif;
+
+    height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+}
+
+.card{
+
+    width:340px;
+
+    background:white;
+
+    border-radius:25px;
+
+    padding:35px;
+
+    text-align:center;
+
+    box-shadow:0 15px 40px rgba(0,0,0,.25);
+
+}
+
+.logo{
+
+    font-size:82px;
+
+}
+
+h1{
+
+    color:#0d6efd;
+
+    margin-top:15px;
+
+}
+
+h3{
+
+    color:#666;
+
+    margin-top:8px;
+
+    font-weight:normal;
+
+}
+
+button{
+
+    margin-top:35px;
+
+    width:100%;
+
+    border:none;
+
+    background:#0d6efd;
+
+    color:white;
+
+    font-size:22px;
+
+    padding:18px;
+
+    border-radius:15px;
+
+    cursor:pointer;
+
+}
+
+button:hover{
+
+    background:#0956c6;
+
+}
+
+.info{
+
+    margin-top:25px;
+
+    color:#777;
+
+    font-size:14px;
+
+}
+
+footer{
+
+    margin-top:30px;
+
+    color:#999;
+
+    font-size:12px;
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="card">
+
+<div class="logo">💧</div>
+
+<h1>COMPESA</h1>
+
+<h3>CEP 53.300-030</h3>
+
+<button onclick="consultar()">
+
+Consultar Abastecimento
+
+</button>
+
+<div class="info">
+
+Consulta rápida ao calendário oficial.
+
+</div>
+
+<footer>
+
+Criado por Aurelucia
+
+</footer>
+
+</div>
+
+<script>
+
+function consultar(){
+
+window.location.href="https://giscomp.compesa.com.br/calendario.html";
+
+}
+
+</script>
+
+</body>
+
+</html>
